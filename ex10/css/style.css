@@ -1,0 +1,155 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 24px 16px;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #eef2f6;
+  color: #333;
+  display: flex;
+  justify-content: center;
+}
+
+.form-card {
+  width: 100%;
+  max-width: 680px;
+  background: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+.form-header {
+  background: #0b7a6c;
+  color: #ffffff;
+  padding: 18px 24px;
+}
+
+.form-header h1 {
+  margin: 0 0 4px;
+  font-size: 1.3rem;
+}
+
+.form-header p {
+  margin: 0;
+  font-size: 0.85rem;
+  opacity: 0.92;
+}
+
+form {
+  padding: 20px 24px 24px;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.field {
+  margin-bottom: 14px;
+}
+
+.row .field {
+  margin-bottom: 0;
+}
+
+label {
+  display: block;
+  font-size: 0.84rem;
+  font-weight: bold;
+  color: #334155;
+  margin-bottom: 5px;
+}
+
+input:not([type="checkbox"]):not([type="submit"]):not([type="reset"]),
+select,
+textarea {
+  width: 100%;
+  padding: 9px 12px;
+  border: 1px solid #d1d9e0;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 0.9rem;
+  background: #ffffff;
+  color: #333;
+}
+
+textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: #0b7a6c;
+}
+
+input[type="checkbox"] {
+  width: auto;
+  margin: 0 8px 0 0;
+  accent-color: #1668C1;
+  vertical-align: middle;
+  cursor: pointer;
+}
+
+input[type="checkbox"] + label {
+  display: inline;
+  font-weight: normal;
+  font-size: 0.88rem;
+  cursor: pointer;
+}
+
+label:has(input[type="checkbox"]) {
+  display: inline-flex;
+  align-items: center;
+  font-weight: normal;
+  font-size: 0.88rem;
+  margin-bottom: 16px;
+  cursor: pointer;
+}
+
+button[type="submit"],
+input[type="submit"] {
+  width: auto;
+  background: #0b7a6c;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 20px;
+  font-size: 0.9rem;
+  font-weight: bold;
+  cursor: pointer;
+  margin-right: 8px;
+}
+
+button[type="submit"]:hover,
+input[type="submit"]:hover {
+  background: #096358;
+}
+
+button[type="reset"],
+input[type="reset"] {
+  width: auto;
+  background: #e9eef3;
+  color: #334155;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 20px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+button[type="reset"]:hover,
+input[type="reset"]:hover {
+  background: #dce3ea;
+}
+input::placeholder,
+textarea::placeholder {
+  color: #333333;
+  opacity: 1;
+}
