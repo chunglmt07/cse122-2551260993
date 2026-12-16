@@ -1,0 +1,52 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 30px 16px;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #e9edf2;
+  display: flex;
+  justify-content: center;
+}
+
+.may-tinh {
+  width: 100%;
+  max-width: 360px;
+  background: #111827;
+  border-radius: 16px;
+  padding: 18px;
+  box-shadow: 0 18px 44px rgba(0, 0, 0, .35);
+}
+
+.man-hinh {
+  background: #022c22;
+  border-radius: 12px;
+  padding: 18px 20px;
+  text-align: right;
+  margin-bottom: 14px;
+  min-height: 96px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+.pheptinh { color: #4ade80; opacity: .75; font-size: 1.1rem; min-height: 1.4rem; word-break: break-all; }
+.ketqua   { color: #4ade80; font-size: 2.4rem; font-weight: bold; word-break: break-all; }
+
+.ban-phim {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+button {
+  border: none;
+  padding: 18px 0;
+  border-radius: 12px;
+  font-size: 1.15rem;
+  cursor: pointer;
+  color: #e5e7eb;
+  background: #25313f;   
+}
+button:active { transform: translateY(1px); }
+.op { background: #0d6efd; color: #FFFFFF; }       
+.clear { background: #dc2626; color: #FFFFFF; }    
+.equal { background: #16a34a; color: #FFFFFF; }    
+.zero { grid-column: span 2; }
