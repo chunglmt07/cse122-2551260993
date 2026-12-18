@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bài 20 — Hiệu ứng ảnh với CSS Filter</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute">
+    <filter id="wave-filter">
+      <feTurbulence type="turbulence" baseFrequency="0.02 0.05" numOctaves="2" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="18"
+                         xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </svg>
+
+  <div class="khung-anh">
+    <img id="anh" src="images/hoahong.gif" alt="Hoa hồng">
+    <div class="special">Special For You</div>
+  </div>
+
+  <div class="thanh-nut" id="thanh-nut"></div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
