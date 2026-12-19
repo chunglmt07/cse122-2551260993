@@ -1,0 +1,130 @@
+:root {
+  --primary: #C62828;
+  --primary-dark: #8E0000;
+  --accent: #FFE082;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #FFFFFF;
+  color: #333;
+}
+
+.layout {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 200px 1fr 160px;
+  grid-template-rows: auto 1fr;
+  grid-template-areas:
+    "banner banner banner"
+    "menu   main   qc";
+  gap: 0;
+}
+
+.banner {
+  grid-area: banner;
+  background: var(--primary) url('../images/Nen_banner.jpg') no-repeat center center / cover;
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 18px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.5);
+}
+.banner img {
+  height: 34px;
+  width: auto;
+}
+
+.menu {
+  grid-area: menu;
+  background: linear-gradient(180deg, var(--primary), var(--primary-dark));
+  padding: 10px 0;
+}
+.menu a {
+  display: block;
+  color: #FFFFFF;
+  text-decoration: none;
+  padding: 10px 16px;
+  font-size: .9rem;
+  border-bottom: 1px solid rgba(255, 255, 255, .12);
+}
+.menu a:hover,
+.menu a.active,
+.menu a[aria-current="page"] {
+  background: rgba(0, 0, 0, .22);
+  font-weight: bold;
+}
+
+.main {
+  grid-area: main;
+  background: #FFFFFF;
+  padding: 16px 20px;
+}
+.main h2 {
+  color: var(--primary);
+  margin: 0 0 12px;
+}
+
+.menu-con {
+  background: var(--accent);
+  border-radius: 6px;
+  padding: 10px 14px;
+  font-size: .9rem;
+  margin-bottom: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+}
+.menu-con a {
+  color: #5D4037;
+  text-decoration: none;
+  font-weight: 600;
+}
+.menu-con a::before {
+  content: "• ";
+  color: var(--primary);
+}
+.menu-con a:hover,
+.menu-con a.active {
+  color: var(--primary);
+  text-decoration: underline;
+}
+
+.noi-dung-con {
+  background: #FFFFFF url('../images/Nen6.GIF') repeat;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  padding: 16px 20px;
+  line-height: 1.8;
+  color: #333;
+}
+.noi-dung-con p { margin: 0 0 12px; }
+.noi-dung-giua { text-align: center; }
+
+.qc {
+  grid-area: qc;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 10px;
+}
+.qc img {
+  width: 100%;
+  height: auto;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+@media (max-width: 760px) {
+  .layout {
+    grid-template-columns: 1fr;
+    grid-template-areas: "banner" "menu" "main" "qc";
+  }
+}
