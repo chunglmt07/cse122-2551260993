@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bài 22 — Chế độ Sáng / Tối</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="panel">
+    <header class="top">
+      <h1>Chế độ Tối / Sáng</h1>
+      <label class="switch" aria-label="Chuyển đổi chế độ Sáng / Tối">
+        <input type="checkbox" id="toggle">
+        <span class="slider" aria-hidden="true"></span>
+      </label>
+    </header>
+
+    <section class="card">
+      <h2>Biến CSS (CSS Variables)</h2>
+      <p>Toàn bộ màu sắc được khai báo trong <code>:root</code> và ghi đè bằng class <code>.dark</code>.</p>
+    </section>
+    <section class="card">
+      <h2>Chuyển đổi bằng JavaScript</h2>
+      <p>Nút gạt thêm/bỏ class <code>.dark</code> trên <code>&lt;body&gt;</code> — mọi thành phần tự đổi màu.</p>
+    </section>
+    <section class="card">
+      <h2>Chuyển màu mượt</h2>
+      <p>Dùng <code>transition</code> để màu nền và chữ chuyển dần, không bị giật.</p>
+    </section>
+
+    <p class="note" id="note" aria-live="polite">Đây là giao diện ở chế độ SÁNG (đang tắt).</p>
+  </main>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
